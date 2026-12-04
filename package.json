@@ -1,0 +1,14 @@
+{
+  "name": "pcosync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PCO Tracker - Full-stack PCOS cycle, symptom, lifestyle, and hormone tracking platform powered by MongoDB.",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test"
+  }
+}
